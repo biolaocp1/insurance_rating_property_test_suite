@@ -1,0 +1,27 @@
+{
+  "actual_rating_rules_found": false,
+  "actual_quote_engine_exercised": false,
+  "evidence_mode": "controlled_documented_rating_rules",
+  "scenarios": 55760,
+  "random_runs": 50000,
+  "targeted_boundary_runs": 5760,
+  "mismatch_count": 30933,
+  "distinct_signatures": 11,
+  "signature_counts": {
+    "discount_factor|total": 22115,
+    "region_factor|total": 2267,
+    "discount_factor|region_factor|total": 1987,
+    "age_factor|total": 1780,
+    "age_factor|discount_factor|total": 1665,
+    "age_factor|region_factor|total": 162,
+    "age_factor|discount_factor|region_factor|total": 157,
+    "discount_factor": 752,
+    "total": 28,
+    "age_factor": 10,
+    "age_factor|discount_factor": 10
+  },
+  "metamorphic_violations": {
+    "deductible_monotonicity": 20
+  },
+  "tests_passed": 22
+}
